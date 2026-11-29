@@ -13,8 +13,7 @@ Currently building **[Oxypace](https://oxypace.com.tr)** — a real-time communi
 - **[CineHub](https://github.com/nkohlei/CineHub)** · [Live](https://cine-hub-ten-eosin.vercel.app)  
   Modern TypeScript web application for discovering and tracking movies & series.
 - **[moon](https://github.com/nkohlei/moon)** · [Live](https://moon-woad-two.vercel.app)  
-  Minimal JavaScript web project focused on clean visual design and responsiveness.
-
+  Interactive 3D Moon explorer and 27K high-fidelity tiled lunar surface atlas built with Three.js and Vite.
 ---
 
 #### Tech Stack
