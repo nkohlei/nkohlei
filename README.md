@@ -1,16 +1,31 @@
-## Hi there 👋
+### Hi, I'm Bilal Yılmaz 👋
 
-<!--
-**nkohlei/nkohlei** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack web and mobile developer focused on real-time communication, scalable social platforms, and clean monochrome user interfaces.
 
-Here are some ideas to get you started:
+Currently building **[Oxypace](https://oxypace.com.tr)** — a real-time community, messaging, and live audio/video platform spanning Web, Android, and Desktop.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+#### Featured Work
+
+- **[Oxypace](https://github.com/nkohlei/Oxypace)** · [Live](https://oxypace.com.tr)  
+  Real-time portal-based social platform with instant messaging, LiveKit voice/video rooms, synchronized Watch Party, native Android app (Capacitor + OTA updates), and Cloudflare R2 media pipeline.
+- **[CineHub](https://github.com/nkohlei/CineHub)** · [Live](https://cine-hub-ten-eosin.vercel.app)  
+  Modern TypeScript web application for discovering and tracking movies & series.
+- **[moon](https://github.com/nkohlei/moon)** · [Live](https://moon-woad-two.vercel.app)  
+  Minimal JavaScript web project focused on clean visual design and responsiveness.
+
+---
+
+#### Tech Stack
+
+- **Frontend & Mobile:** React, Vite, Next.js, TypeScript, JavaScript, Capacitor (Android / Java)
+- **Backend & Real-Time:** Node.js, Express, Socket.IO, LiveKit (WebRTC), Redis
+- **Data & Infrastructure:** MongoDB, Cloudflare R2 / CDN, Nginx, PM2, Oracle Cloud (OCI), Firebase (FCM)
+
+---
+
+#### Connect
+
+- Website: [oxypace.com.tr](https://oxypace.com.tr)
+- GitHub: [@nkohlei](https://github.com/nkohlei)
